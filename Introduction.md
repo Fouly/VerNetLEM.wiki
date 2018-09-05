@@ -1,2 +1,9 @@
-In this contribution, a method for feed-in power prediction from photovoltaics, based on georeferenced power production and climate data is described. The method takes into account that photovoltaic power production is influenced by various parameters: a) geographical location on earth and orientation of the panels, b) time of the year (changing sun elevation over the year), c) time of the day (HOSTE ET AL. 2009) (changing sun position over each day), d) climate (e.g. weather, wind, cloud, atmospheric conditions, etc…), e) shadowing effects caused by local topography (SALVATORE & FRANCISCO 2015), and f) panel-specific parameters (e.g. efficiency of the solar panel, condition like dust, dirt or snow cover). Whereas, the aforementioned parameters (a-e) do play a pivotal role in the global horizontal irradiance (GHI), diffuse horizontal irradiance (DHI), and shortwave radiation received on the Earth surface, the panel-specific parameters are highly individual.
+In this contribution, a method for feed-in power prediction from photovoltaics, based on georeferenced power production and climate data is described. The method takes into account that photovoltaic power production is influenced by various parameters: 
+1. geographical location on earth and orientation of the panels, 
+2. time of the year (changing sun elevation over the year), 
+3. time of the day (HOSTE ET AL. 2009) (changing sun position over each day), 
+4. climate (e.g. weather, wind, cloud, atmospheric conditions, etc…), 
+5. shadowing effects caused by local topography (SALVATORE & FRANCISCO 2015), and 
+6. panel-specific parameters (e.g. efficiency of the solar panel, condition like dust, dirt or snow cover). 
+Whereas, the aforementioned parameters (1-5) do play a pivotal role in the global horizontal irradiance (GHI), diffuse horizontal irradiance (DHI), and shortwave radiation received on the Earth surface, the panel-specific parameters are highly individual.
 Within the course of this research, diverse meteorological aspects that play a role in the feed-in power have been investigated.
