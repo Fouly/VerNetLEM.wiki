@@ -22,7 +22,7 @@ Within the course of this research, diverse meteorological aspects that play a r
 The first step in this research project was to obtain a reliable and continuous stream of photovoltaic power production data. Online services for providing crowd sourced photovoltaic power data, such as PVOutput were inspected and analysed. More than 50 photovoltaic stations in the area of Utrecht (Netherlands) were picked from PVOutput and selected for further investigation as shown in the figure below.
 ![PVOutput stations](https://user-images.githubusercontent.com/4009846/45159111-31bf1180-b1e6-11e8-9748-3b116529a844.png)
 
-# Fetching power production readings from PVOutput - Implementation
+# Acquisition of power production data from photovoltaics stations - Implementation
 
 In order to store the PVOutput production data, FME workbench has been created 
 
@@ -31,3 +31,8 @@ FME Workbench: PVOutput_Customise_ChartGenerator_Observations_Final_All_Stations
 MySQL Table: `pvoutputdb`.`attenuation_smoothed`
 
 The same workflow has been applied on the EnBW ODR and the PVOutput data and the readings have been geo-referenced and stored in a geo-database in order to allow for spatial analysis, such as spatial autocorrelation of the power production data, spatial interpolation, and spatial correlation with meteorological data (see 3.5).
+
+In this section, we will explain in details the creation of the database schema for the feed-in power from photovoltaic power production data. They were then stored in the database named ‘PVOutput’ and ‘EnBW_ODR’ respectively. ‘Stations’ table was created as shown in tables 1 & 2.
+The stations were then connected to the feed-in power production through the foreign key located at the observations table called ‘fk_station_id’ allowing it to have a one-to-many relationship, whereas one station can have many power production readings throughout the day / month / year. The ‘observation’ table is created as shown in table 3.
+
+![](https://user-images.githubusercontent.com/4009846/45164895-dac03900-b1f3-11e8-8774-ba66bd76ece5.png)
