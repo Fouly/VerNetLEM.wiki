@@ -16,3 +16,6 @@ Within the course of this research, diverse meteorological aspects that play a r
 
 # Road map
 ![](https://user-images.githubusercontent.com/4009846/45151196-f0226c80-b1cd-11e8-88fe-815900f8f50a.png)
+
+
+# Acquisition of power production data from photovoltaics stations
