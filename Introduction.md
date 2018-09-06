@@ -8,4 +8,4 @@ In this contribution, a method for feed-in power prediction from photovoltaics, 
 Whereas, the aforementioned parameters (1-5) do play a pivotal role in the global horizontal irradiance (GHI), diffuse horizontal irradiance (DHI), and shortwave radiation received on the Earth surface, the panel-specific parameters are highly individual.
 Within the course of this research, diverse meteorological aspects that play a role in the feed-in power have been investigated.
 
-##Implementation
+# Getting there
