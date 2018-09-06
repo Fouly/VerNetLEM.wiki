@@ -36,3 +36,5 @@ In this section, we will explain in details the creation of the database schema 
 The stations were then connected to the feed-in power production through the foreign key located at the observations table called ‘fk_station_id’ allowing it to have a one-to-many relationship, whereas one station can have many power production readings throughout the day / month / year. The ‘observation’ table is created as shown in table 3.
 
 ![](https://user-images.githubusercontent.com/4009846/45164895-dac03900-b1f3-11e8-8774-ba66bd76ece5.png)
+
+Each station’s power reading has a date-time stamp, actual power that has been produced, maximum power that is could be produced at this point in time by this very station under clear-sky condition, normalised power. Other attributes that have been created are being used during the process of normalised power generation.
