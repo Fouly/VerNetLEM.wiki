@@ -1,3 +1,5 @@
+# Abstract
+
 In this contribution, a method for feed-in power prediction from photovoltaics, based on georeferenced power production and climate data is described. The method takes into account that photovoltaic power production is influenced by various parameters: 
 1. geographical location on earth and orientation of the panels, 
 2. time of the year (changing sun elevation over the year), 
