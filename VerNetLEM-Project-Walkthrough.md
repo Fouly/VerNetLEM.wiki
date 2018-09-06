@@ -17,9 +17,7 @@ Within the course of this research, diverse meteorological aspects that play a r
 # Road map
 ![Overview of the proposed approach](https://user-images.githubusercontent.com/4009846/45151196-f0226c80-b1cd-11e8-88fe-815900f8f50a.png)
 
-
 # Acquisition of power production data from photovoltaics stations
 
 The first step in this research project was to obtain a reliable and continuous stream of photovoltaic power production data. Online services for providing crowd sourced photovoltaic power data, such as PVOutput1 were inspected and analysed. More than 50 photovoltaic stations in the area of Utrecht (Netherlands) were picked from PVOutput and selected for further investigation (see figure 2).
-
 ![PVOutput stations](https://user-images.githubusercontent.com/4009846/45159111-31bf1180-b1e6-11e8-9748-3b116529a844.png)
