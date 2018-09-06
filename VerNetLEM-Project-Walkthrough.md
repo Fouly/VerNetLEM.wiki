@@ -15,3 +15,4 @@ Whereas, the aforementioned parameters (1-5) do play a pivotal role in the globa
 Within the course of this research, diverse meteorological aspects that play a role in the feed-in power have been investigated.
 
 # Road map
+![](C:\Users\Mostafa\Temp content\mostafa\Work & Research\AED-SICAD\PFGK18\diagrams\Flowchart4.emf)
