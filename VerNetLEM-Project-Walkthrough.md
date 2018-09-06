@@ -19,5 +19,15 @@ Within the course of this research, diverse meteorological aspects that play a r
 
 # Acquisition of power production data from photovoltaics stations
 
-The first step in this research project was to obtain a reliable and continuous stream of photovoltaic power production data. Online services for providing crowd sourced photovoltaic power data, such as PVOutput1 were inspected and analysed. More than 50 photovoltaic stations in the area of Utrecht (Netherlands) were picked from PVOutput and selected for further investigation (see figure 2).
+The first step in this research project was to obtain a reliable and continuous stream of photovoltaic power production data. Online services for providing crowd sourced photovoltaic power data, such as PVOutput were inspected and analysed. More than 50 photovoltaic stations in the area of Utrecht (Netherlands) were picked from PVOutput and selected for further investigation as shown in the figure below.
 ![PVOutput stations](https://user-images.githubusercontent.com/4009846/45159111-31bf1180-b1e6-11e8-9748-3b116529a844.png)
+
+# Fetching power production readings from PVOutput - Implementation
+
+In order to store the PVOutput production data, FME workbench has been created 
+
+FME Workbench: PVOutput_Customise_ChartGenerator_Observations_Final_All_Stations.fmw
+
+MySQL Table: `pvoutputdb`.`attenuation_smoothed`
+
+The same workflow has been applied on the EnBW ODR and the PVOutput data and the readings have been geo-referenced and stored in a geo-database in order to allow for spatial analysis, such as spatial autocorrelation of the power production data, spatial interpolation, and spatial correlation with meteorological data (see 3.5).
