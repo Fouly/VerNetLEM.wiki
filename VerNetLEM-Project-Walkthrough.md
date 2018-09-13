@@ -26,8 +26,7 @@ The first step in this research project was to obtain a reliable and continuous 
 
 In order to store the PVOutput production data, FME workbench has been created 
 
-FME Workbench: PVOutput_Customise_ChartGenerator_Observations_Final_All_Stations.fmw
-[PVOutput_Customise_ChartGenerator_Observations_Final_All_Stations.zip](https://github.com/RWTH-EBC/AixLib/files/2379313/PVOutput_Customise_ChartGenerator_Observations_Final_All_Stations.zip)
+FME Workbench: [PVOutput_Customise_ChartGenerator_Observations_Final_All_Stations.zip](https://github.com/RWTH-EBC/AixLib/files/2379313/PVOutput_Customise_ChartGenerator_Observations_Final_All_Stations.zip)
 
 MySQL Table: `pvoutputdb`.`attenuation_smoothed`
 
